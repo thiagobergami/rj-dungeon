@@ -32,7 +32,7 @@ Leia a coluna do meio pensando no tema do desafio. Se RJ já usa `for` e `if` pa
 | **master** · tech lead | Define interfaces e identifica quem depende delas. | Planejar e testar uma migração por etapas, mantendo consumidores de versões diferentes em funcionamento. |
 | **challenger** · referência aspiracional “Google” | Compara algoritmos e arquiteturas, quantifica custos e explica em quais condições uma solução funciona. | Combinar correção, escala e evolução do sistema e justificar as garantias escolhidas. |
 
-Para ver exemplos de tarefas e como reconhecer o domínio de cada competência, consulte o [guia completo dos níveis](agents/skills/gerar-trilha/references/niveis.md).
+Para ver exemplos de tarefas e como reconhecer o domínio de cada competência, consulte o [guia completo dos níveis](.agents/skills/gerar-trilha/references/niveis.md).
 
 ## Como resolver a trilha gerada
 
@@ -52,8 +52,6 @@ Na mochila, por exemplo, um item de peso 4 cabe quando restam exatamente 4 unida
 
 Quando a suíte mostrar `OK`, siga para a próxima questão pelo índice. Cada questão pode ser executada separadamente.
 
-## Por que existem `agents/` e `.agents/`?
+## Onde editar a skill
 
-A pasta `agents/skills/gerar-trilha/` foi escolhida no plano do projeto para guardar os arquivos que editamos: as [instruções da skill](agents/skills/gerar-trilha/SKILL.md) e o [guia dos níveis](agents/skills/gerar-trilha/references/niveis.md).
-
-O Codex procura as skills do repositório em `.agents/skills/`. Por isso, `.agents/skills/gerar-trilha` é um **link simbólico** que aponta para a pasta acima. Assim, `$gerar-trilha` usa os mesmos arquivos que você vê em `agents/`, e cada mudança precisa ser feita em um só lugar. [Documentação do Codex sobre descoberta de skills](https://developers.openai.com/codex/skills/)
+O Codex encontra `$gerar-trilha` em `.agents/skills/gerar-trilha/`. Para mudar como as questões são geradas, edite as [instruções da skill](.agents/skills/gerar-trilha/SKILL.md). Para ajustar o que cada nível pressupõe ou ensina, edite o [guia dos níveis](.agents/skills/gerar-trilha/references/niveis.md).

@@ -4,13 +4,13 @@ RJ deve conseguir abrir a primeira questão, escrever algumas linhas e descobrir
 
 ## 1. Definir como pedir uma trilha
 
-- [x] Criar `agents/skills/gerar-trilha/SKILL.md` com o nome `gerar-trilha`, uma descrição de quando usar a skill e instruções de geração em português. Documentar no README do repositório um pedido que aponte para esse arquivo.
+- [x] Criar `.agents/skills/gerar-trilha/SKILL.md` com o nome `gerar-trilha`, uma descrição de quando usar a skill e instruções de geração em português. Documentar no README do repositório um pedido que aponte para esse arquivo.
 - [x] Aceitar dois dados obrigatórios, nível e desafio. Exemplo de pedido completo: “Use a skill gerar-trilha. Nível bronze. Quero que RJ implemente uma mochila de RPG que receba uma sequência de pesos e guarde, em ordem, cada item que ainda couber.”
 - [x] Usar a linguagem indicada no pedido. Como padrão inicial proposto, usar Python 3 com `unittest` para que RJ possa começar com a biblioteca padrão. Registrar a linguagem e o comando de execução na trilha. Se o desafio já exigir outra linguagem, usar o executor de testes correspondente.
 
 ## 2. Escolher o ponto de partida pelo que RJ consegue fazer
 
-- [x] Registrar os nove perfis abaixo em `agents/skills/gerar-trilha/references/niveis.md`. A coluna de entrada descreve o que a skill pode presumir. A última coluna dá um exemplo de como verificar o domínio de um objetivo ao fim de uma sequência. Os exemplos podem ser substituídos por tarefas equivalentes no tema escolhido.
+- [x] Registrar os nove perfis abaixo em `.agents/skills/gerar-trilha/references/niveis.md`. A coluna de entrada descreve o que a skill pode presumir. A última coluna dá um exemplo de como verificar o domínio de um objetivo ao fim de uma sequência. Os exemplos podem ser substituídos por tarefas equivalentes no tema escolhido.
 
 ### Fundamentos de programação
 
