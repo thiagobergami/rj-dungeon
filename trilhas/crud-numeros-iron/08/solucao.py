@@ -1,3 +1,5 @@
 def indice_negativo(indice):
-    # Escreva sua solução aqui.
-    pass
+    if indice < 0:
+        return True
+    else:
+        return False

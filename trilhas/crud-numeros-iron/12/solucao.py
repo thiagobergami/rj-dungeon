@@ -1,3 +1,9 @@
 def adicionar(numeros, valor):
-    # Escreva sua solução aqui.
-    pass
+
+    numeros.append(valor)
+
+    return None
+
+"""
+nesse problema eu vou usar o parametro valor pra adicionar um elemento ao final da lista numeros
+"""

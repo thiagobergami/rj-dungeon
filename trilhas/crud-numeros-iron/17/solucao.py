@@ -1,8 +1,12 @@
 def excluir(numeros, indice):
-    # Escreva sua solução aqui.
-    pass
+    if 0 <= indice < len(numeros):
+        numeros.pop(indice)
+    else:
+        return None
 
 
 def consultar(numeros, indice):
-    # Escreva sua solução aqui.
-    pass
+    if indice in range(len(numeros)):
+        return numeros[indice]
+    else:
+        return None

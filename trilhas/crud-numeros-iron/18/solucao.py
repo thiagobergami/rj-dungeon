@@ -1,18 +1,25 @@
 def adicionar(numeros, valor):
-    # Escreva sua solução aqui.
-    pass
+    numeros.append(valor)
+
+    return None
 
 
 def consultar(numeros, indice):
-    # Escreva sua solução aqui.
-    pass
+    if  indice in range(len(numeros)):
+        return numeros[indice]
+    else:
+        return None
 
 
 def atualizar(numeros, indice, valor):
-    # Escreva sua solução aqui.
-    pass
+    if 0 <= indice < len(numeros):
+         numeros[indice] = valor
+    else:
+        return None
 
 
 def excluir(numeros, indice):
-    # Escreva sua solução aqui.
-    pass
+    if  indice in range(len(numeros)):
+        numeros.pop(indice)
+    else:
+        return None
