@@ -2,6 +2,14 @@
 
 Trilhas de programação para RJ praticar um desafio em etapas. Cada questão traz uma tarefa, material de estudo e testes que ele pode rodar enquanto programa.
 
+## Trilhas disponíveis
+
+| Nível | Trilha | O que você vai praticar |
+| --- | --- | --- |
+| Iron | [CRUD de números](trilhas/crud-numeros-iron/README.md) | Consultar e alterar números em uma lista. |
+| Bronze · MD1 | [Relatório de números](trilhas/md1-relatorio-numeros-bronze/README.md) | Contar, filtrar e somar números usando laços e condições. |
+| Bronze · MD2 | [Mochila com capacidade limitada](trilhas/md2-mochila-bronze/README.md) | Atualizar o espaço livre e usá-lo para decidir se o próximo item cabe. |
+
 ## Gerar uma trilha com o Codex
 
 Abra este repositório e faça um pedido como este:
@@ -36,7 +44,7 @@ Para ver exemplos de tarefas e como reconhecer o domínio de cada competência, 
 
 ## Como resolver a trilha gerada
 
-Abra o índice em `trilhas/<desafio>-<nivel>/README.md`. Ele mostra a ordem das questões, os pré-requisitos e qual regra do desafio final cada uma prepara. Se você gerar a mesma trilha novamente, a skill cria outra pasta numerada para preservar suas respostas.
+Abra o índice da trilha na tabela acima. Para uma trilha recém-gerada, procure o índice em `trilhas/<desafio>-<nivel>/README.md`. O índice mostra a ordem das questões, os pré-requisitos e qual regra do desafio final cada uma prepara. Se você gerar a mesma trilha novamente, a skill cria outra pasta numerada para preservar suas respostas.
 
 Pelo índice, abra a primeira questão. Em Python, o `README.md` da questão explica a tarefa, `solucao.py` é o arquivo que você edita e `test_solucao.py` contém os casos usados para conferir o resultado. No terminal, dentro da pasta dessa questão, execute:
 
