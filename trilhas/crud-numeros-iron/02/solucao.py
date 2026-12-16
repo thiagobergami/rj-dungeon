@@ -1,2 +1,3 @@
 def guardar_numero(numero):
-    return None
+    guardado = numero
+    return guardado

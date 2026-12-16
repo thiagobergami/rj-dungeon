@@ -1,2 +1,2 @@
 def contar_numeros(numeros):
-    return None
+    return len(numeros)

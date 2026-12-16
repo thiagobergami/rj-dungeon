@@ -1,2 +1,2 @@
 def numero_inicial():
-    return 0
+    return 7

@@ -1,0 +1,43 @@
+name: Testes unitários
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Executar todos os testes unitários
+        run: |
+          python - <<'PY'
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          testes = sorted(caminho for caminho in Path('.').rglob('test*.py') if caminho.is_file())
+          if not testes:
+              sys.exit('Nenhum arquivo test*.py encontrado.')
+
+          falhou = False
+          for teste in testes:
+              print(f'Executando {teste}', flush=True)
+              # Cada exercício importa o próprio solucao.py.
+              resultado = subprocess.run(
+                  [sys.executable, '-B', '-m', 'unittest', '-v', teste.name],
+                  cwd=teste.parent,
+              )
+              if resultado.returncode != 0:
+                  falhou = True
+
+          sys.exit(falhou)
+          PY
