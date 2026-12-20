@@ -1,2 +1,6 @@
 def filtrar_pesos(pesos, capacidade):
-    return None
+    nova_lista = []
+    for item in pesos:
+        if item <= capacidade:
+            nova_lista = nova_lista + [item]
+    return nova_lista
