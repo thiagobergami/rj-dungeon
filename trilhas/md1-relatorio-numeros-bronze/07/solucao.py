@@ -1,2 +1,5 @@
 def somar_numeros(numeros):
-    return None
+    contador = 0
+    for item in numeros:
+        contador = contador + item
+    return contador
