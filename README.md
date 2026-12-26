@@ -9,6 +9,7 @@ Trilhas de programação para RJ praticar um desafio em etapas. Cada questão tr
 | Iron | [CRUD de números](trilhas/crud-numeros-iron/README.md) | Consultar e alterar números em uma lista. |
 | Bronze · MD1 | [Relatório de números](trilhas/md1-relatorio-numeros-bronze/README.md) | Contar, filtrar e somar números usando laços e condições. |
 | Bronze · MD2 | [Mochila com capacidade limitada](trilhas/md2-mochila-bronze/README.md) | Atualizar o espaço livre e usá-lo para decidir se o próximo item cabe. |
+| Bronze · MD3 | [Expedição pela masmorra](trilhas/md3-expedicao-bronze/README.md) | Acompanhar vida, mochila, dinheiro e descanso num jogo de terminal com salas sorteadas. |
 
 ## Gerar uma trilha com o Codex
 

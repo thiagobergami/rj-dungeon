@@ -33,3 +33,5 @@ Na primeira execução, escolha um teste marcado com `FAIL` e leia a regra corre
 | [03 · Registre o espaço livre após cada item](03/README.md) | 02 e somas parciais do MD1 | Levar o espaço restante de uma iteração para a seguinte. |
 | [04 · Registre o espaço livre após cada tentativa](04/README.md) | 02, 03 | Registrar o espaço após aceitar ou recusar um item e seguir até o fim da lista. |
 | [05 · Monte a mochila](05/README.md) | 01, 04 | Construir a lista com os pesos aceitos usando o espaço livre que muda durante o laço. |
+
+Depois de montar a mochila, siga para a [MD3 · Expedição pela masmorra](../md3-expedicao-bronze/README.md).
